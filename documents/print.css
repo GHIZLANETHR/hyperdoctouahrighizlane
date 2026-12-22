@@ -1,0 +1,27 @@
+@font-face{font-family:S;src:url(../assets/fonts/serif-400-normal.woff2);font-weight:400}
+@font-face{font-family:S;src:url(../assets/fonts/serif-400-italic.woff2);font-weight:400;font-style:italic}
+@font-face{font-family:S;src:url(../assets/fonts/serif-600-normal.woff2);font-weight:600}
+@font-face{font-family:S;src:url(../assets/fonts/serif-700-normal.woff2);font-weight:700}
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+html{background:#fff}
+body{width:210mm;margin:0 auto;padding:7mm 12mm 5mm;font:8.3pt/1.22 S,Georgia,serif;color:#111;font-variant-ligatures:none}
+a{color:#1746a2;text-decoration:none}
+h1{font-size:19pt;line-height:1.1;margin:0}
+.role{font-weight:700;font-size:10.5pt;color:#1746a2;margin:1mm 0}
+.contact{margin:0}
+h2{font-size:9.6pt;color:#1746a2;border-bottom:.8pt solid #111;margin:1.8mm 0 .6mm;line-height:1.2;text-transform:uppercase}
+h3{font-size:9.2pt;margin:0;line-height:1.3}h3 i{font-weight:400}
+.r{display:flex;justify-content:space-between;gap:6mm;margin-top:.8mm}
+.r span{color:#555;white-space:nowrap}
+.s{display:flex;justify-content:space-between;color:#444}
+.s i{color:#333}
+p{margin:.4mm 0}
+ul{margin:.4mm 0;padding-left:4.2mm}
+li{margin:0}
+.k p{display:grid;grid-template-columns:34mm 1fr}
+.letter{padding:22mm 24mm;font-size:11pt;line-height:1.5}
+.letter header{border-bottom:1pt solid #111;padding-bottom:4mm;margin-bottom:8mm}
+.letter p{margin:0 0 3.6mm}
+.letter header p{margin:0}
+.letter .role{margin:1mm 0}
